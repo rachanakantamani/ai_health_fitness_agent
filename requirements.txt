@@ -1,0 +1,4 @@
+# Streamlit app with Groq via Agno
+streamlit==1.40.2
+agno
+groq
