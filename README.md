@@ -48,6 +48,11 @@ Before anything else, Please get a free Gemini API Key provided by Google AI her
 3. **Run the Streamlit app**
     ```bash
     streamlit run health_agent.py
+    optional
+     already: source venv/bin/activate
+./venv/bin/python -m pip install -U pip
+./venv/bin/python -m pip install -U -r requirements.txt
+./venv/bin/python -m streamlit run health_agent.py
     ```
 
 
